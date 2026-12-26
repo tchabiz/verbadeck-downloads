@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VerbaDeck — رزم Anki احترافية لتعلم اللغات | Smart CEFR Anki Decks</title>
+  <meta name="description" content="أتقن أهم كلمات اللغات في 15 دقيقة يومياً مع رزم Anki المصممة بعناية: قاموس أكسفورد Oxford 3000 (A1–B2) بنطق بريطاني وأمريكي، تحكم بسرعة النطق، أمثلة صوتية، ورسوم توضيحية تعليمية.">
+  <meta name="keywords" content="VerbaDeck, Oxford 3000 Anki deck, Anki Arabic English, بطاقات أنكي, كلمات أكسفورد 3000, تعلم الإنجليزية, CEFR A1 B2">
+  <meta name="theme-color" content="#0B1120">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VerbaDeck — Smart CEFR Anki Decks for Language Mastery">
+  <meta property="og:description" content="Master core vocabulary in 15 minutes a day with dual UK/US audio, built-in speed controls, and curated illustrations. Try 200 words free.">
+  <meta property="og:image" content="assets/og-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+  <!-- Fonts: Plus Jakarta Sans (EN) + Cairo (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "VerbaDeck Oxford 3000 Smart Anki Deck (A1–B2)",
+    "description": "3,308 curated CEFR English-Arabic Anki flashcards with dual UK/US audio, built-in playback speed controls, two spoken examples per word, and 3,011 curated educational illustrations.",
+    "brand": {
+      "@type": "Brand",
+      "name": "VerbaDeck"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "5.00",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- =========================================================
+       Navbar
+       ========================================================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="VerbaDeck Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="6" width="21" height="16" rx="3.5" fill="#38BDF8"/>
+            <rect x="5" y="11" width="21" height="16" rx="3.5" fill="#FFFFFF"/>
+            <path d="M11.7 15.2H14.1L15.5 20.6L16.9 15.2H19.3L16.7 23H14.3L11.7 15.2Z" fill="#0F172A"/>
+          </svg>
+        </span>
+        <span>VerbaDeck</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#languages" data-i18n="nav.decks">اللغات والرزم</a>
+        <a href="#demo-card" data-i18n="nav.demo">تجربة البطاقة</a>
+        <a href="#features" data-i18n="nav.features">المميزات</a>
+        <a href="#pricing" data-i18n="nav.pricing">الأسعار</a>
+        <a href="#faq" data-i18n="nav.faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn active" data-lang="ar">العربية</button>
+        </div>
+
+        <a
+          href="downloads/VerbaDeck_Oxford_3000_A1_Free_200.apkg"
+          download="VerbaDeck_Oxford_3000_A1_Free_200.apkg"
+          class="btn btn-primary btn-sm nav-cta-desktop"
+          data-i18n="nav.tryFree"
+        >جرّب 200 كلمة مجاناً</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="mobile-drawer-links">
+        <a href="#languages" data-i18n="nav.decks">اللغات والرزم</a>
+        <a href="#demo-card" data-i18n="nav.demo">تجربة البطاقة</a>
+        <a href="#features" data-i18n="nav.features">المميزات</a>
+        <a href="#pricing" data-i18n="nav.pricing">الأسعار</a>
+        <a href="#faq" data-i18n="nav.faq">الأسئلة الشائعة</a>
+        <a
+          href="downloads/VerbaDeck_Oxford_3000_A1_Free_200.apkg"
+          download="VerbaDeck_Oxford_3000_A1_Free_200.apkg"
+          class="btn btn-primary btn-block"
+          data-i18n="nav.tryFree"
+        >جرّب 200 كلمة مجاناً</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================
+         Hero Section + Live Interactive Anki Card Preview
+         ========================================================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="dot-live" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">متوافق مع Anki على الكمبيوتر والأندرويد والآيفون و AnkiWeb</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">أتقن أهم كلمات اللغة في 15 دقيقة يومياً.</h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            رزم Anki مصممة بعناية وفق مستويات CEFR، بنطق بريطاني وأمريكي، تحكم مدمج بسرعة النطق، أمثلة صوتية عملية، ورسوم توضيحية تعليمية واضحة.
+          </p>
+
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary btn-lg" data-open-checkout="bundle" id="heroBundleBtn">
+              <span data-i18n="hero.ctaBundle">احصل على الباقة الكاملة — $5</span>
+            </button>
+            <a
+              href="downloads/VerbaDeck_Oxford_3000_A1_Free_200.apkg"
+              download="VerbaDeck_Oxford_3000_A1_Free_200.apkg"
+              class="btn btn-secondary btn-lg"
+              data-i18n="hero.ctaFree"
+            >جرّب 200 كلمة مجاناً</a>
+          </div>
+
+          <div class="trust-strip">
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="hero.trust1">دفع مرة واحدة بدون اشتراك</span>
+            </span>
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="hero.trust2">تحميل فوري بصيغة .apkg</span>
+            </span>
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="hero.trust3">3,308 كلمة (A1 إلى B2)</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Live Interactive Anki Card Widget -->
+        <div id="demo-card">
+          <div class="demo-shell" aria-label="Interactive Anki Card Preview">
+            <div class="demo-topbar">
+              <div class="demo-topbar-left">
+                <span class="demo-live-badge" data-i18n="demo.liveBadge">Live Card Demo</span>
+                <span class="demo-counter" id="demoCounter">1 / 5</span>
+              </div>
+              <div class="demo-nav">
+                <button type="button" class="demo-nav-btn" id="demoPrevBtn" aria-label="Previous card">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button type="button" class="demo-nav-btn" id="demoNextBtn" aria-label="Next card">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="demo-card-body">
+              <div class="card-word-row">
+                <div class="card-word-main">
+                  <h2 class="card-word" id="cardWord">afraid</h2>
+                  <span class="card-pos-badge" id="cardPos">adj.</span>
+                </div>
+                <span class="card-cefr-badge" id="cardCefr">A1</span>
+              </div>
+
+              <div class="card-ipa" id="cardIpa">/əˈfreɪd/</div>
+
+              <div class="card-audio-bar">
+                <div class="audio-btn-group">
+                  <button type="button" class="audio-pill" id="btnPlayUk" data-audio-slot="uk">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span>UK</span>
+                  </button>
+                  <button type="button" class="audio-pill" id="btnPlayUs" data-audio-slot="us">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span>US</span>
+                  </button>
+                </div>
+
+                <div class="speed-control" role="group" aria-label="Audio playback speed">
+                  <button type="button" class="speed-btn active" data-speed="1">1x</button>
+                  <button type="button" class="speed-btn" data-speed="0.75">0.75x</button>
+                  <button type="button" class="speed-btn" data-speed="0.6">0.6x</button>
+                </div>
+              </div>
+
+              <div class="card-image-wrap" id="cardImageWrap">
+                <img id="cardImage" src="assets/demo/01_afraid.jpg" alt="afraid illustration" loading="eager">
+              </div>
+
+              <div class="function-word-note" id="functionWordNote">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                <span id="functionWordNoteText">Grammar/function word: image frame hidden automatically for clean review.</span>
+              </div>
+
+              <p class="card-def-en" id="cardDefEn">feeling fear or worry about something</p>
+
+              <button type="button" class="spoiler-btn" id="btnRevealMeaning">
+                <span id="meaningBtnText">Reveal Arabic Translation</span>
+              </button>
+
+              <div class="card-examples">
+                <div class="example-row">
+                  <button type="button" class="example-play-btn" id="btnPlayEx1" data-audio-slot="ex1" aria-label="Play example 1">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                  </button>
+                  <div class="example-text-col">
+                    <p class="example-en" id="cardEx1En"></p>
+                    <button type="button" class="example-ar-toggle" id="btnRevealEx1"></button>
+                  </div>
+                </div>
+
+                <div class="example-row">
+                  <button type="button" class="example-play-btn" id="btnPlayEx2" data-audio-slot="ex2" aria-label="Play example 2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                  </button>
+                  <div class="example-text-col">
+                    <p class="example-en" id="cardEx2En"></p>
+                    <button type="button" class="example-ar-toggle" id="btnRevealEx2"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="demo-anki-bar" aria-label="Simulated Anki review buttons">
+              <button type="button" class="anki-rate-btn rate-again" data-rate-next>
+                <span class="anki-rate-time">&lt;1m</span>
+                <span class="anki-rate-label" data-i18n="demo.again">Again</span>
+              </button>
+              <button type="button" class="anki-rate-btn rate-hard" data-rate-next>
+                <span class="anki-rate-time">&lt;10m</span>
+                <span class="anki-rate-label" data-i18n="demo.hard">Hard</span>
+              </button>
+              <button type="button" class="anki-rate-btn rate-good" data-rate-next>
+                <span class="anki-rate-time">1d</span>
+                <span class="anki-rate-label" data-i18n="demo.good">Good</span>
+              </button>
+              <button type="button" class="anki-rate-btn rate-easy" data-rate-next>
+                <span class="anki-rate-time">4d</span>
+                <span class="anki-rate-label" data-i18n="demo.easy">Easy</span>
+              </button>
+            </div>
+          </div>
+
+          <p class="demo-hint" data-i18n="demo.hint">
+            جرّب بنفسك: اضغط على UK أو US، غيّر سرعة النطق إلى 0.6x، وتنقّل بين 5 بطاقات حقيقية من مستويات A1 إلى B2.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         Languages Catalog
+         ========================================================= -->
+    <section class="section section-alt" id="languages">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="langs.kicker">كتالوج اللغات</span>
+          <h2 class="section-title" data-i18n="langs.title">اختر لغتك المستهدفة</h2>
+          <p class="section-sub" data-i18n="langs.sub">
+            نبني كل رزمة بالاعتماد على أشهر القوائم الرسمية المعتمدة لكل لغة وفق مستويات CEFR، بنفس الجودة والتصميم الموحد.
+          </p>
+        </div>
+
+        <div class="lang-grid">
+          <!-- English -->
+          <article class="lang-card is-live">
+            <div>
+              <div class="lang-card-top">
+                <span class="lang-code">EN</span>
+                <span class="status-badge status-live" data-i18n="langs.live">متاح الآن</span>
+              </div>
+              <h3 style="margin-top: 14px;" data-i18n="langs.enTitle">الإنجليزية — Oxford 3000</h3>
+              <p class="lang-source" data-i18n="langs.enSub">القائمة الرسمية لأهم 3,308 كلمة أساسية</p>
+              <div class="lang-meta" style="margin-top: 14px;">
+                <span class="meta-chip">A1: 900</span>
+                <span class="meta-chip">A2: 872</span>
+                <span class="meta-chip">B1: 809</span>
+                <span class="meta-chip">B2: 727</span>
+              </div>
+            </div>
+            <div class="lang-card-foot">
+              <a href="#pricing" class="btn btn-primary btn-sm btn-block" data-i18n="langs.enCta">عرض الباقات والأسعار</a>
+            </div>
+          </article>
+
+          <!-- German -->
+          <article class="lang-card">
+            <div>
+              <div class="lang-card-top">
+                <span class="lang-code">DE</span>
+                <span class="status-badge status-soon" data-i18n="langs.soon">قريباً</span>
+              </div>
+              <h3 style="margin-top: 14px;" data-i18n="langs.deTitle">الألمانية — Goethe A1–B2</h3>
+              <p class="lang-source" data-i18n="langs.deSub">مفردات معهد غوته الرسمية مع الأدوات Der/Die/Das والجمع</p>
+            </div>
+            <div class="lang-card-foot">
+              <a href="https://t.me/VerbaDeck" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm btn-block" data-i18n="langs.notifyCta">تابع الإطلاق على تليجرام</a>
+            </div>
+          </article>
+
+          <!-- French -->
+          <article class="lang-card">
+            <div>
+              <div class="lang-card-top">
+                <span class="lang-code">FR</span>
+                <span class="status-badge status-soon" data-i18n="langs.soon">قريباً</span>
+              </div>
+              <h3 style="margin-top: 14px;" data-i18n="langs.frTitle">الفرنسية — DELF A1–B2</h3>
+              <p class="lang-source" data-i18n="langs.frSub">المفردات الأساسية لاختبارات DELF و TCF مع النطق الفرنسي الواضح</p>
+            </div>
+            <div class="lang-card-foot">
+              <a href="https://t.me/VerbaDeck" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm btn-block" data-i18n="langs.notifyCta">تابع الإطلاق على تليجرام</a>
+            </div>
+          </article>
+
+          <!-- Spanish -->
+          <article class="lang-card">
+            <div>
+              <div class="lang-card-top">
+                <span class="lang-code">ES</span>
+                <span class="status-badge status-soon" data-i18n="langs.soon">قريباً</span>
+              </div>
+              <h3 style="margin-top: 14px;" data-i18n="langs.esTitle">الإسبانية — DELE A1–B2</h3>
+              <p class="lang-source" data-i18n="langs.esSub">مفردات معهد ثيربانتس الأساسية مع الأمثلة الصوتية والصور</p>
+            </div>
+            <div class="lang-card-foot">
+              <a href="https://t.me/VerbaDeck" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm btn-block" data-i18n="langs.notifyCta">تابع الإطلاق على تليجرام</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Real Verified Stats of English Oxford 3000 Deck -->
+        <div class="stats-band" aria-label="Oxford 3000 Deck Statistics">
+          <div class="stat-box">
+            <span class="stat-num">3,308<span>+</span></span>
+            <span class="stat-label" data-i18n="stats.words">بطاقة مصنفة بدقة (A1–B2)</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">13,232</span>
+            <span class="stat-label" data-i18n="stats.audio">تسجيل صوتي (UK + US + جملتين)</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">3,011</span>
+            <span class="stat-label" data-i18n="stats.images">رسم توضيحي تعليمي مفلتر</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">3<span>x</span></span>
+            <span class="stat-label" data-i18n="stats.speeds">سرعات نطق مدمجة (1x / 0.75x / 0.6x)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         Features + Comparison
+         ========================================================= -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="feat.kicker">لماذا VerbaDeck؟</span>
+          <h2 class="section-title" data-i18n="feat.title">مصممة لحفظ حقيقي بدون تشتيت</h2>
+          <p class="section-sub" data-i18n="feat.sub">
+            كل تفصيلة في القالب والوسائط تم اختبارها على تطبيق Anki وموقع AnkiWeb لتعمل بسلاسة من أول ثانية.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </div>
+            <h3 data-i18n="feat.f1Title">نطق بريطاني وأمريكي + أمثلة صوتية</h3>
+            <p data-i18n="feat.f1Desc">كل بطاقة تحتوي على 4 مقاطع صوتية واضحة: نطق الكلمة باللهجتين البريطانية والأمريكية ونطق جملتين كاملتين في سياق يومي.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 data-i18n="feat.f2Title">تحكم مدمج بسرعة النطق</h3>
+            <p data-i18n="feat.f2Desc">أبطئ النطق إلى 0.75x أو 0.6x بضغطة زر واحدة داخل البطاقة لسماع مخارج الحروف بوضوح بدون أي إضافات خارجية.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <h3 data-i18n="feat.f3Title">رسوم تعليمية وفلترة ذكية</h3>
+            <p data-i18n="feat.f3Desc">رسوم توضيحية واضحة تعبّر عن المعنى مباشرة، مع إخفاء إطار الصورة تلقائياً للكلمات النحوية مثل حروف الجر وأدوات الربط.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3 data-i18n="feat.f4Title">تفكير بالإنجليزي قبل كشف العربي</h3>
+            <p data-i18n="feat.f4Desc">التعريف الإنجليزي يظهر أولاً لتعوّد عقلك على الفهم المباشر، والترجمة العربية مخفية خلف زر كشف فوري عند الحاجة.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3 data-i18n="feat.f5Title">توافق كامل مع كل الأجهزة و AnkiWeb</h3>
+            <p data-i18n="feat.f5Desc">قالب متجاوب بمقاسات مدروسة ليظهر كامل البطاقة على شاشة الهاتف والكمبيوتر و AnkiWeb بدون روابط مكسورة.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <h3 data-i18n="feat.f6Title">تدرج منظم ومحتوى نظيف</h3>
+            <p data-i18n="feat.f6Desc">رزم مقسمة بوضوح من A1 إلى B2 لتبدأ من مستواك مباشرة، مع أمثلة يومية عملية ونظيفة ومناسبة لجميع الأعمار.</p>
+          </div>
+        </div>
+
+        <!-- Comparison -->
+        <div class="compare-grid">
+          <div class="compare-card">
+            <h3 data-i18n="cmp.badTitle">الرزم المجانية العشوائية</h3>
+            <ul class="compare-list">
+              <li><span class="compare-icon bad" aria-hidden="true">×</span><span data-i18n="cmp.b1">كلمات مدموجة بدون ترتيب مستويات واضح.</span></li>
+              <li><span class="compare-icon bad" aria-hidden="true">×</span><span data-i18n="cmp.b2">صور عشوائية غير معبّرة أو غياب الصور بالكامل.</span></li>
+              <li><span class="compare-icon bad" aria-hidden="true">×</span><span data-i18n="cmp.b3">صوت آلي قديم بلهجة واحدة وبدون نطق للأمثلة.</span></li>
+              <li><span class="compare-icon bad" aria-hidden="true">×</span><span data-i18n="cmp.b4">أعطال في الصوت والصور على موقع AnkiWeb والهاتف.</span></li>
+              <li><span class="compare-icon bad" aria-hidden="true">×</span><span data-i18n="cmp.b5">لا يوجد تحكم في سرعة النطق داخل البطاقة.</span></li>
+            </ul>
+          </div>
+
+          <div class="compare-card is-verba">
+            <h3 data-i18n="cmp.goodTitle">رزم VerbaDeck الاحترافية</h3>
+            <ul class="compare-list">
+              <li><span class="compare-icon good" aria-hidden="true">✓</span><span data-i18n="cmp.g1">مقسمة بدقة إلى A1 و A2 و B1 و B2 مع ملف شامل مرتب.</span></li>
+              <li><span class="compare-icon good" aria-hidden="true">✓</span><span data-i18n="cmp.g2">3,011 رسماً توضيحياً تعليمياً (أكثر من 91% من الكلمات).</span></li>
+              <li><span class="compare-icon good" aria-hidden="true">✓</span><span data-i18n="cmp.g3">4 تسجيلات لكل كلمة: نطق بريطاني + أمريكي + نطق الجملتين.</span></li>
+              <li><span class="compare-icon good" aria-hidden="true">✓</span><span data-i18n="cmp.g4">مفحوصة بالكامل وتعمل بسلاسة على التطبيق و AnkiWeb.</span></li>
+              <li><span class="compare-icon good" aria-hidden="true">✓</span><span data-i18n="cmp.g5">أزرار سرعة نطق مدمجة (1x / 0.75x / 0.6x) بدون إضافات.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         Pricing Section
+         ========================================================= -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="section-kicker" data-i18n="price.kicker">الأسعار والباقات</span>
+          <h2 class="section-title" data-i18n="price.title">دفع مرة واحدة، ملكك للأبد</h2>
+          <p class="section-sub" data-i18n="price.sub">
+            جرّب أول 200 كلمة مجاناً وتأكد من الجودة بنفسك قبل ما تدفع دولاراً واحداً.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1: Free Sample -->
+          <div class="price-card">
+            <div>
+              <p class="price-tier" data-i18n="price.t1Tier">للتجربة</p>
+              <h3 class="price-name" data-i18n="price.t1Name">عينة مجانية — 200 كلمة</h3>
+              <p class="price-desc" data-i18n="price.t1Desc">أول 200 كلمة من مستوى A1 بكامل المميزات لتجربة القالب والصوتيات والصور بنفسك.</p>
+
+              <div class="price-amount-row">
+                <span class="price-amount" data-i18n="price.t1Price">مجاناً</span>
+                <span class="price-note" data-i18n="price.t1Note">16.2 ميجابايت</span>
+              </div>
+
+              <ul class="price-features">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t1F1">200 بطاقة من المستوى الأول A1</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t1F2">نطق UK + US ونطق الأمثلة + التحكم بالسرعة</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t1F3">188 رسماً توضيحياً تعليمياً + توافق AnkiWeb</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <a
+                href="downloads/VerbaDeck_Oxford_3000_A1_Free_200.apkg"
+                download="VerbaDeck_Oxford_3000_A1_Free_200.apkg"
+                class="btn btn-secondary btn-block"
+                data-i18n="price.t1Cta"
+              >تحميل العينة المجانية (.apkg)</a>
+              <p class="price-foot-sub" data-i18n="price.t1Foot">تحميل مباشر فوري بدون تسجيل</p>
+            </div>
+          </div>
+
+          <!-- Tier 2: Single Level -->
+          <div class="price-card">
+            <div>
+              <p class="price-tier" data-i18n="price.t2Tier">مستوى واحد</p>
+              <h3 class="price-name" data-i18n="price.t2Name">اختر مستواك (A1 أو A2 أو B1 أو B2)</h3>
+              <p class="price-desc" data-i18n="price.t2Desc">مناسب إذا كنت تريد التركيز على مستوى محدد فقط من Oxford 3000.</p>
+
+              <div class="price-amount-row">
+                <span class="price-amount" id="priceSingle">$2</span>
+                <span class="price-note" data-i18n="price.once">دفع مرة واحدة</span>
+              </div>
+
+              <ul class="price-features">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t2F1">مستوى كامل واحد (من 727 إلى 900 كلمة)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t2F2">جميع الصوتيات (UK + US + جملتين لكل كلمة)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t2F3">الرسوم التعليمية + أزرار سرعة النطق</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t2F4">دعم فني عبر إنستغرام وتليجرام</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <button type="button" class="btn btn-ghost btn-block" data-open-checkout="single" data-i18n="price.t2Cta">
+                اطلب مستوى واحد
+              </button>
+              <p class="price-foot-sub" data-i18n="price.payMethodsShort">PayPal / بطاقة • كريبتو USDT • دفع محلي بالجزائر</p>
+            </div>
+          </div>
+
+          <!-- Tier 3: Full Bundle (Featured) -->
+          <div class="price-card featured">
+            <span class="popular-tag" data-i18n="price.popular">الأكثر طلباً</span>
+            <div>
+              <p class="price-tier" data-i18n="price.t3Tier">الباقة الشاملة</p>
+              <h3 class="price-name" data-i18n="price.t3Name">Oxford 3000 الكاملة (A1–B2)</h3>
+              <p class="price-desc" data-i18n="price.t3Desc">جميع المستويات الأربعة كاملة في ملفات منفصلة + ملف واحد مجمع مرتب بـ Subdecks.</p>
+
+              <div class="price-amount-row">
+                <span class="price-amount" id="priceBundle">$5</span>
+                <span class="price-old" id="priceBundleOld">$10</span>
+                <span class="price-note" data-i18n="price.bundleNote">عرض الإطلاق (أو 1,000 دج)</span>
+              </div>
+
+              <ul class="price-features">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t3F1">جميع الـ 3,308 كلمة (A1 + A2 + B1 + B2)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t3F2">5 ملفات .apkg (كل مستوى مستقل + الملف الشامل)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t3F3">13,232 مقطعاً صوتياً + 3,011 رسماً توضيحياً</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span data-i18n="price.t3F4">تحديثات مجانية للرزمة + دعم سريع عبر إنستغرام وتليجرام</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <button type="button" class="btn btn-primary btn-block btn-lg" data-open-checkout="bundle" data-i18n="price.t3Cta">
+                احصل على الباقة الكاملة
+              </button>
+              <p class="price-foot-sub" data-i18n="price.payMethodsShort">PayPal / بطاقة • كريبتو USDT • دفع محلي بالجزائر</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3-Step Installation Guide
+         ========================================================= -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="section-kicker" data-i18n="steps.kicker">طريقة الاستعمال</span>
+          <h2 class="section-title" data-i18n="steps.title">ابدأ في أقل من دقيقتين</h2>
+          <p class="section-sub" data-i18n="steps.sub">لا تحتاج أي إعدادات معقدة أو إضافات إضافية — كل شيء مبرمج داخل الملف.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 data-i18n="steps.s1Title">ثبّت تطبيق Anki</h3>
+            <p data-i18n="steps.s1Desc">تطبيق Anki مجاني تماماً على الكمبيوتر والأندرويد (AnkiDroid) والويب (AnkiWeb)، ومتوفر أيضاً على الآيفون (AnkiMobile).</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 data-i18n="steps.s2Title">افتح ملف .apkg</h3>
+            <p data-i18n="steps.s2Desc">بعد التحميل اضغط مباشرة على الملف (أو اختر Import من داخل التطبيق) وسيتم استيراد البطاقات مع كل الصور والصوتيات تلقائياً.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 data-i18n="steps.s3Title">راجع 15 دقيقة يومياً</h3>
+            <p data-i18n="steps.s3Desc">خصص 15–20 كلمة جديدة يومياً، وسيقوم نظام التكرار المتباعد (SRS) في Anki بتذكيرك بكل كلمة قبل أن تنساها.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FAQ
+         ========================================================= -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <span class="section-kicker" data-i18n="faq.kicker">الأسئلة الشائعة</span>
+          <h2 class="section-title" data-i18n="faq.title">كل ما تحتاج معرفته قبل الشراء</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span data-i18n="faq.q1">هل تعمل الرزم على الهاتف (أندرويد وآيفون) والكمبيوتر؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" data-i18n="faq.a1">
+              نعم، القالب مصمم ومتوافق بالكامل مع Anki Desktop (ويندوز، ماك، لينكس)، و AnkiDroid (أندرويد)، و AnkiMobile (آيفون وآيباد)، وحتى موقع AnkiWeb في المتصفح بما في ذلك أزرار سرعة النطق والصور.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq.q2">هل السعر اشتراك شهري أم دفع لمرة واحدة؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" data-i18n="faq.a2">
+              دفع لمرة واحدة فقط. بمجرد استلام ملفات .apkg تصبح ملكك للأبد وتعمل حتى بدون اتصال بالإنترنت بعد استيرادها في تطبيق Anki.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq.q3">كيف أستلم الملفات بعد الدفع؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" data-i18n="faq.a3">
+              عند الدفع المحلي داخل الجزائر (BaridiMob / CCP) أو الكريبتو (USDT) أو PayPal، نرسل لك جميع ملفات المستويات مباشرة عبر رسائل إنستغرام (@amir_tch7) أو تليجرام (@tchabizEN) فور التأكيد.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq.q4">لماذا لا تحتوي بعض الكلمات مثل (after, because, the) على صورة؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" data-i18n="faq.a4">
+              لأن بعض الكلمات النحوية والمجردة جداً لا تتوفر لها رسمة دقيقة، فنقوم بإخفاء إطار الصورة تلقائياً لتبقى البطاقة نظيفة ومركزة على الأمثلة والنطق (بينما تحتوي 3,011 كلمة — أكثر من 91% — على رسوم توضيحية تعليمية دقيقة ومناسبة للجميع).
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq.q5">متى تتوفر رزم الألمانية والفرنسية والإسبانية؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" data-i18n="faq.a5">
+              نعمل عليها بالتدريج بنفس الجودة والمعايير (البداية بالألمانية Goethe A1–B2 ثم الفرنسية والإسبانية). انضم لقناة VerbaDeck على تليجرام ليصلك إشعار فور إطلاق كل لغة جديدة مع العينة المجانية الخاصة بها.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         Final CTA Banner
+         ========================================================= -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2 data-i18n="cta.title">جاهز تبدأ حفظ الكلمات بذكاء؟</h2>
+            <p data-i18n="cta.sub">حمّل عينة الـ 200 كلمة المجانية الآن أو احصل على حزمة Oxford 3000 الكاملة دفعة واحدة.</p>
+          </div>
+          <div class="hero-cta" style="margin: 0;">
+            <button type="button" class="btn btn-primary btn-lg" data-open-checkout="bundle" data-i18n="cta.btnBuy">احصل على الباقة الكاملة</button>
+            <a href="https://t.me/VerbaDeck" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg" data-i18n="cta.btnChannel">انضم لقناة VerbaDeck</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       Footer
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="6" width="21" height="16" rx="3.5" fill="#38BDF8"/>
+                <rect x="5" y="11" width="21" height="16" rx="3.5" fill="#FFFFFF"/>
+                <path d="M11.7 15.2H14.1L15.5 20.6L16.9 15.2H19.3L16.7 23H14.3L11.7 15.2Z" fill="#0F172A"/>
+              </svg>
+            </span>
+            <span>VerbaDeck</span>
+          </a>
+          <p data-i18n="footer.desc">رزم Anki مصممة بعناية لتعلم أهم مفردات اللغات العالمية بالصوت والصور التعليمية.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="https://www.instagram.com/amir_tch7" target="_blank" rel="noopener noreferrer" data-i18n="footer.instagram">إنستغرام (@amir_tch7)</a>
+          <a href="https://t.me/VerbaDeck" target="_blank" rel="noopener noreferrer" data-i18n="footer.channel">قناة تليجرام</a>
+          <a href="https://t.me/tchabizEN" target="_blank" rel="noopener noreferrer" data-i18n="footer.support">التواصل عبر تليجرام</a>
+          <a href="mailto:amirtca127@gmail.com">amirtca127@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearNow">2026</span> VerbaDeck. <span data-i18n="footer.rights">جميع الحقوق محفوظة.</span></span>
+        <span data-i18n="footer.disclaimer">منتج مستقل متوافق مع تطبيق Anki ولا يتبع رسمياً لـ Anki أو Oxford University Press.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       Checkout Modal
+       ========================================================= -->
+  <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="modalTitle" data-i18n="modal.title">اختر طريقة الدفع المناسبة</h3>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-summary">
+          <div>
+            <div class="modal-plan-title" id="modalPlanTitle">Oxford 3000 — الباقة الكاملة (A1–B2)</div>
+            <div class="modal-plan-sub" id="modalPlanSub">3,308 كلمة • 5 ملفات .apkg</div>
+          </div>
+          <div class="modal-price" id="modalPlanPrice">$5</div>
+        </div>
+
+        <div class="level-picker" id="levelPicker">
+          <span class="level-picker-label" data-i18n="modal.pickLevel">اختر المستوى المطلوب:</span>
+          <div class="level-pills">
+            <button type="button" class="level-pill active" data-level="A1">A1</button>
+            <button type="button" class="level-pill" data-level="A2">A2</button>
+            <button type="button" class="level-pill" data-level="B1">B1</button>
+            <button type="button" class="level-pill" data-level="B2">B2</button>
+          </div>
+        </div>
+
+        <div class="pay-methods">
+          <a href="https://ig.me/m/amir_tch7" target="_blank" rel="noopener noreferrer" class="pay-option" id="payInstagramLink" style="border-color: rgba(56, 189, 248, 0.7); background: rgba(56, 189, 248, 0.08);">
+            <div>
+              <span class="pay-option-title" data-i18n="modal.igTitle">الطلب السريع عبر رسائل إنستغرام (@amir_tch7)</span>
+              <span class="pay-option-desc" id="payInstagramDesc" data-i18n="modal.igDesc">الأسرع — الدفع المحلي بالجزائر (BaridiMob / CCP: 1,000 دج) أو PayPal / USDT</span>
+            </div>
+            <span class="pay-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="#" target="_blank" rel="noopener noreferrer" class="pay-option" id="payLocalLink">
+            <div>
+              <span class="pay-option-title" data-i18n="modal.localTitle">الدفع المحلي داخل الجزائر عبر تليجرام (BaridiMob / CCP)</span>
+              <span class="pay-option-desc" data-i18n="modal.localDesc">إرسال فوري للملفات عبر @tchabizEN بعد التحويل</span>
+            </div>
+            <span class="pay-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="#" target="_blank" rel="noopener noreferrer" class="pay-option" id="payPaypalLink">
+            <div>
+              <span class="pay-option-title" data-i18n="modal.paypalTitle">PayPal أو بطاقة بنكية</span>
+              <span class="pay-option-desc" id="payPaypalDesc" data-i18n="modal.paypalDesc">دفع دولي سريع واستلام فوري لملفات .apkg</span>
+            </div>
+            <span class="pay-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="#" target="_blank" rel="noopener noreferrer" class="pay-option" id="payCryptoLink">
+            <div>
+              <span class="pay-option-title" data-i18n="modal.cryptoTitle">كريبتو (USDT / Binance Pay)</span>
+              <span class="pay-option-desc" data-i18n="modal.cryptoDesc">تواصل سريع عبر تليجرام @tchabizEN أو إنستغرام @amir_tch7</span>
+            </div>
+            <span class="pay-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <p class="modal-note" data-i18n="modal.note">
+          تحتاج مساعدة قبل الدفع؟ راسلني مباشرة على إنستغرام @amir_tch7 أو تليجرام @tchabizEN أو الإيميل amirtca127@gmail.com
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 13,
+    "word": "afraid",
+    "pos": "adj.",
+    "cefr": "A1",
+    "ipa": "/əˈfreɪd/",
+    "def_en": "feeling fear or worry about something",
+    "meaning_ar": "خَائِفٌ / قَلِقٌ",
+    "ex1_en": "The little cat was <span class=\"hl\">afraid</span> of the loud thunder.",
+    "ex1_ar": "كانت القطة الصغيرة خائفة من صوت الرعد العالي.",
+    "ex2_en": "Don't be <span class=\"hl\">afraid</span> to ask questions in class.",
+    "ex2_ar": "لا تخف من طرح الأسئلة في الفصل.",
+    "image": "assets/demo/01_afraid.jpg",
+    "audio": {
+      "uk": "assets/demo/01_afraid_uk.mp3",
+      "us": "assets/demo/01_afraid_us.mp3",
+      "ex1": "assets/demo/01_afraid_ex1.mp3",
+      "ex2": "assets/demo/01_afraid_ex2.mp3"
+    }
+  },
+  {
+    "id": 1005,
+    "word": "bridge",
+    "pos": "n.",
+    "cefr": "A2",
+    "ipa": "/brɪdʒ/",
+    "def_en": "a structure built over a river, road, or railway to allow people and vehicles to cross",
+    "meaning_ar": "جِسْرٌ / كُوبْرِي",
+    "ex1_en": "We drove across the long stone <span class=\"hl\">bridge</span> over the Nile.",
+    "ex1_ar": "قدنا السيارة عبر الجسر الحجري الطويل فوق النيل.",
+    "ex2_en": "Engineers designed a pedestrian <span class=\"hl\">bridge</span> near the school.",
+    "ex2_ar": "صمم المهندسون جسراً للمشاة بالقرب من المدرسة.",
+    "image": "assets/demo/02_bridge.jpg",
+    "audio": {
+      "uk": "assets/demo/02_bridge_uk.mp3",
+      "us": "assets/demo/02_bridge_us.mp3",
+      "ex1": "assets/demo/02_bridge_ex1.mp3",
+      "ex2": "assets/demo/02_bridge_ex2.mp3"
+    }
+  },
+  {
+    "id": 1774,
+    "word": "academic",
+    "pos": "adj.",
+    "cefr": "B1",
+    "ipa": "/ˌæk.əˈdem.ɪk/",
+    "def_en": "connected with education, schools, universities, and scholarly study",
+    "meaning_ar": "أَكَادِيمِيٌّ / دِرَاسِيٌّ",
+    "ex1_en": "The university year is divided into two main <span class=\"hl\">academic</span> terms.",
+    "ex1_ar": "تنقسم السنة الجامعية إلى فصلين دراسيين رئيسيين.",
+    "ex2_en": "She received a prize for her high <span class=\"hl\">academic</span> performance in biology.",
+    "ex2_ar": "حصلت على جائزة لأدائها الأكاديمي المتميز في علم الأحياء.",
+    "image": "assets/demo/03_academic.jpg",
+    "audio": {
+      "uk": "assets/demo/03_academic_uk.mp3",
+      "us": "assets/demo/03_academic_us.mp3",
+      "ex1": "assets/demo/03_academic_ex1.mp3",
+      "ex2": "assets/demo/03_academic_ex2.mp3"
+    }
+  },
+  {
+    "id": 3145,
+    "word": "satellite",
+    "pos": "n.",
+    "cefr": "B2",
+    "ipa": "/ˈsæt.əl.aɪt/",
+    "def_en": "an electronic device launched into orbit around the Earth to collect information or relay signals",
+    "meaning_ar": "قَمَرٌ صِنَاعِيٌّ",
+    "ex1_en": "A new weather <span class=\"hl\">satellite</span> transmits detailed cloud images every hour.",
+    "ex1_ar": "يرسل قمر صناعي جديد للطقس صوراً تفصيلية للسحب كل ساعة.",
+    "ex2_en": "Navigation apps rely on signals from multiple <span class=\"hl\">satellites</span> in space.",
+    "ex2_ar": "تعتمد تطبيقات الملاحة على إشارات من عدة أقمار صناعية في الفضاء.",
+    "image": "assets/demo/04_satellite.jpg",
+    "audio": {
+      "uk": "assets/demo/04_satellite_uk.mp3",
+      "us": "assets/demo/04_satellite_us.mp3",
+      "ex1": "assets/demo/04_satellite_ex1.mp3",
+      "ex2": "assets/demo/04_satellite_ex2.mp3"
+    }
+  },
+  {
+    "id": 14,
+    "word": "after",
+    "pos": "prep.",
+    "cefr": "A1",
+    "ipa": "/ˈɑːf.tə(r)/",
+    "def_en": "later in time than an event; following behind",
+    "meaning_ar": "بَعْدَ",
+    "ex1_en": "We usually go for a short walk <span class=\"hl\">after</span> dinner.",
+    "ex1_ar": "نذهب عادة في نزهة قصيرة مشياً بعد العشاء.",
+    "ex2_en": "Tuesday comes right <span class=\"hl\">after</span> Monday.",
+    "ex2_ar": "يأتي يوم الثلاثاء مباشرة بعد يوم الاثنين.",
+    "image": "",
+    "audio": {
+      "uk": "assets/demo/05_after_uk.mp3",
+      "us": "assets/demo/05_after_us.mp3",
+      "ex1": "assets/demo/05_after_ex1.mp3",
+      "ex2": "assets/demo/05_after_ex2.mp3"
+    }
+  }
+]
